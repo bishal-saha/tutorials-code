@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Companion code for Build an eval suite for an LLM feature on iambishal.com"
 requires-python = ">=3.12"
 dependencies = [
-  "anthropic==2.12.0",
+  "anthropic==2.17.0",
 ]
 
 [dependency-groups]
